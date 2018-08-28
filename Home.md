@@ -8,8 +8,10 @@ S3l3ctor is:
 * Being developed by Matt when he's not doing homework
 * Is undergoing closed Alpha testing right now
 
-S3lecot is **not**:
+S3l3ctor is **not**:
 * Done yet
 * Accepting donations not made in 4043d
 * A MMU2 clone
 * For the faint of heart (yet!)
+
+If you'd like to make your very own pile of precisely shaped plastic that happens to resemble the STLs linked herein, start by taking a look at the BOM page.
