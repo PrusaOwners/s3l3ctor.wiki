@@ -1,0 +1,15 @@
+Welcome to the S3l3ctor wiki! This is the introduction page, where I talk about what S3l3ctor is.
+
+S3l3ctor is:
+* A 100% open source filament selector
+* Costs under $120
+* Can use up to 6 colors at once
+* Can work on any printer with a USB port or spare pins
+* Being developed by Matt when he's not doing homework
+* Is undergoing closed Alpha testing right now
+
+S3lecot is **not**:
+* Done yet
+* Accepting donations not made in 4043d
+* A MMU2 clone
+* For the faint of heart (yet!)
