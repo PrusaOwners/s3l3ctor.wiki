@@ -1,4 +1,4 @@
-Welcome to the S3l3ctor wiki! This is the introduction page, where I talk about what S3l3ctor is.
+Welcome to the S3l3ctor wiki! This is the introduction page, where I talk about what S3l3ctor is. You can monitor development under the [projects tab.](https://github.com/PrusaOwners/s3l3ctor/projects/1)
 
 S3l3ctor is:
 * A 100% open source filament selector
