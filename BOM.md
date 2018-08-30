@@ -13,22 +13,21 @@ Printed Parts:
 | STL Name              | Quantity |
 | ---- | ---- |
 |**Main body parts**|||
-| MainBodyV2                               | 1 |
+| MainBodyV2.2                               | 1 |
 | barrelidlerholder_v2.STL                | 1 |
 | barrelMotorholder_v2 .STL               | 1|
-| A1R1__Body_spring_x2.STL             | 0|
-| A1R1_AssemblyHolder_x2.STL             | 2 |
+| Prusa-Frame-Clip-Mount             | 2 |
 | RetainerV2.STL                           | 2 |
+|**Tumbler parts**||
+| tumbler-v64-maleEnd	        | 1 |
+| tumbler-v64-motorEnd	       | 1 |
+| tumbler-v69-pin	           | 6 |
+| tumbler-v9-main-supports	 | 6 |
 |||
-|**Extruder end parts**||
-| A1R1_SplitterShroom_x1.stl             | 1 |
+| **Extruder end parts** ||
+| MushroomSplitter             | 1 |
 | For Skelestruder People:                | |
 | PC4-m10_SKELESTRUDER_B1.stl            | 1|
-|**Tumbler parts**||
-| A1R1_tumblerV64_maleEnd_x1.stl        | 1 |
-| A1R1_tumblerV64_motorEnd_x1.stl       | 1 |
-| A1R1_tumblerV69_pin_x6.stl            | 6 |
-| A1R1_tumblerV69_withsupports__x6.stl | 6 |
 
 
 Hardware needed:
