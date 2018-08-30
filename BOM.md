@@ -18,6 +18,7 @@ Printed Parts:
 | barrelMotorholder_v2 .STL               | 1|
 | Prusa-Frame-Clip-Mount             | 2 |
 | RetainerV2.STL                           | 2 |
+|||
 |**Tumbler parts**||
 | tumbler-v64-maleEnd	        | 1 |
 | tumbler-v64-motorEnd	       | 1 |
